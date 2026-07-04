@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#F38181"/>
+  <text x="150" y="140" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="white" opacity="0.9">
+    Charger
+  </text>
+  <text x="150" y="180" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="white" opacity="0.7">
+    Product Image
+  </text>
+</svg>

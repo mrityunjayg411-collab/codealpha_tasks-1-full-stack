@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - CodeAlpha Store</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1><a href="/">CodeAlpha Store</a></h1>
+            </div>
+            <ul class="navbar-links">
+                <li><a href="/products">Products</a></li>
+                <li><a href="/cart">Cart <span class="cart-count">0</span></a></li>
+                <li id="navAuth">
+                    <a href="/login">Login</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="products-page">
+            <aside class="sidebar">
+                <h3>Categories</h3>
+                <div class="category-filter">
+                    <label><input type="radio" name="category" value="all" checked> All Products</label>
+                    <label><input type="radio" name="category" value="Electronics"> Electronics</label>
+                    <label><input type="radio" name="category" value="Accessories"> Accessories</label>
+                </div>
+            </aside>
+
+            <main class="products-main">
+                <h2>All Products</h2>
+                <div class="products-grid" id="productsGrid">
+                    <!-- Products will be loaded here -->
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CodeAlpha E-Commerce Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/products.js"></script>
+</body>
+</html>

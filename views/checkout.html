@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - CodeAlpha Store</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1><a href="/">CodeAlpha Store</a></h1>
+            </div>
+            <ul class="navbar-links">
+                <li><a href="/products">Products</a></li>
+                <li><a href="/cart">Cart <span class="cart-count">0</span></a></li>
+                <li id="navAuth">
+                    <a href="/login">Login</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2>Checkout</h2>
+        <div class="checkout-page">
+            <form id="checkoutForm" class="checkout-form">
+                <div class="form-section">
+                    <h3>Shipping Address</h3>
+                    <input type="text" placeholder="Full Address" id="address" required>
+                    <input type="text" placeholder="City" id="city" required>
+                    <input type="text" placeholder="Postal Code" id="postalCode" required>
+                </div>
+
+                <div class="form-section">
+                    <h3>Payment Method</h3>
+                    <label><input type="radio" name="paymentMethod" value="credit_card" checked> Credit Card</label>
+                    <label><input type="radio" name="paymentMethod" value="debit_card"> Debit Card</label>
+                    <label><input type="radio" name="paymentMethod" value="paypal"> PayPal</label>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-large">Place Order</button>
+            </form>
+
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+                <div id="orderItems"></div>
+                <div class="summary-item total">
+                    <span>Total:</span>
+                    <span id="checkoutTotal">$0.00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CodeAlpha E-Commerce Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/checkout.js"></script>
+</body>
+</html>
